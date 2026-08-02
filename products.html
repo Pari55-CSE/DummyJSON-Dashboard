@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - DummyJSON Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DummyJSON Dashboard</h2>
+
+<div class="menu-toggle" id="menu-toggle">
+☰
+</div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="users.html">Users</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="carts.html">Carts</a></li>
+            <li><a href="quotes.html">Quotes</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Products Dashboard</h1>
+    <p>Browse Products from DummyJSON API</p>
+</section>
+
+<section class="controls">
+    <input type="text" id="search" placeholder="Search Product">
+
+    <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="beauty">Beauty</option>
+        <option value="furniture">Furniture</option>
+        <option value="groceries">Groceries</option>
+        <option value="smartphones">Smartphones</option>
+        <option value="laptops">Laptops</option>
+    </select>
+
+    <select id="sort">
+        <option value="default">Sort</option>
+        <option value="low">Price Low → High</option>
+        <option value="high">Price High → Low</option>
+    </select>
+</section>
+
+<div id="loader" class="loader"></div>
+
+<section class="dashboard" id="productsContainer"></section>
+
+<footer>
+    <p>© 2026 DummyJSON Dashboard</p>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/navbar.js"></script>
+
+</body>
+</html>

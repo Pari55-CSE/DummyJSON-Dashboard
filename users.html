@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Users - DummyJSON Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>DummyJSON Dashboard</h2>
+
+        <div class="menu-toggle" id="menu-toggle">
+    ☰
+</div>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="users.html" class="active">Users</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="carts.html">Carts</a></li>
+            <li><a href="quotes.html">Quotes</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Users Dashboard</h1>
+    <p>Browse all users from the DummyJSON API</p>
+</section>
+
+<section class="controls">
+
+    <input
+        type="text"
+        id="search"
+        placeholder="Search by name">
+
+    <select id="genderFilter">
+        <option value="all">All</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+    </select>
+
+    <select id="sort">
+        <option value="default">Sort</option>
+        <option value="az">Name A-Z</option>
+        <option value="za">Name Z-A</option>
+    </select>
+
+</section>
+
+<div id="loader" class="loader"></div>
+
+<section class="dashboard" id="usersContainer">
+
+</section>
+
+<footer>
+    <p>© 2026 DummyJSON Dashboard</p>
+</footer>
+
+<script src="js/users.js"></script>
+<script src="js/navbar.js"></script>
+
+</body>
+</html>
