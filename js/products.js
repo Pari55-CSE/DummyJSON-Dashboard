@@ -15,7 +15,7 @@ async function fetchProducts() {
         const data = await response.json();
 
         // Temporary delay for testing
-        await new Promise(resolve => setTimeout(resolve, 1000));
+        await new Promise(resolve => setTimeout(resolve, 500));
 
         allProducts = data.products;
 
