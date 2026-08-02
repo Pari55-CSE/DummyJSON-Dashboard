@@ -14,6 +14,9 @@ try{
     const response=await fetch("https://dummyjson.com/quotes");
     const data=await response.json();
 
+    // Temporary delay for testing
+    await new Promise(resolve => setTimeout(resolve, 1000));
+
 allQuotes=data.quotes;
 
 loader.style.display = "none";
@@ -96,7 +99,6 @@ displayQuotes(quotes);
 }
 
 searchInput.addEventListener("input",updateQuotes);
-
 sortSelect.addEventListener("change",updateQuotes);
 
 fetchQuotes();

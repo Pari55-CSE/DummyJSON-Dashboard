@@ -14,6 +14,9 @@ try{
 const response=await fetch("https://dummyjson.com/carts");
 const data=await response.json();
 
+// Temporary delay for testing
+    await new Promise(resolve => setTimeout(resolve, 1000));
+
 allCarts=data.carts;
 
 loader.style.display = "none";

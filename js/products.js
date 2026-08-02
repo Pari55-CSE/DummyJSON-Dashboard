@@ -14,6 +14,9 @@ async function fetchProducts() {
         const response = await fetch("https://dummyjson.com/products");
         const data = await response.json();
 
+        // Temporary delay for testing
+        await new Promise(resolve => setTimeout(resolve, 1000));
+
         allProducts = data.products;
 
         loader.style.display = "none";
