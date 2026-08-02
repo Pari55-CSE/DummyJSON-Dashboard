@@ -50,3 +50,12 @@ https://dummyjson.com/quotes
 ## Author
 
 Pari
+
+## GitHub Repository
+
+https://github.com/Pari55-CSE/pari-dummyjson-dashboard/tree/main
+
+## Live Demo
+
+https://pari-dummyjson-dashboard.netlify.app/
+
