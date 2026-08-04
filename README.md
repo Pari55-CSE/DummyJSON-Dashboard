@@ -50,6 +50,7 @@ https://dummyjson.com/quotes
 ## Author
 
 Pari
+B.Tech CSE 
 
 ## GitHub Repository
 
